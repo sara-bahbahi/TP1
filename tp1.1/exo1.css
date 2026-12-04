@@ -13,19 +13,32 @@ body{
     color:rgb(197, 105, 197);
 }
 
-.mycontainer{
-     width:33%;
-     float:left;
-}
+
 
 .button{
     margin-top:35px;
     border-radius: 5px;
+    padding: 8px 16px;
+    background-color: rgb(224, 214, 224);
+    color: black;
+}
+
+.button:hover{
+    background-color: rgb(197, 105, 197);
+    color: white;
 }
 
 .button2{
     margin-left: 60px;
     border-radius: 5px;
+    padding: 8px 16px;
+    background-color: rgb(224, 214, 224);
+    color: black;
+}
+
+.button2:hover{
+    background-color: rgb(197, 105, 197);
+    color: white;
 }
 
 .reponse{
@@ -34,4 +47,17 @@ body{
 
 u{
     color: rgb(10, 206, 131);
+}
+
+.question {
+  display: flex;
+  align-items: center;  
+  gap: 10px;
+  margin: 15px 0;
+}
+.mycontainer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 40px;  
 }

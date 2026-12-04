@@ -28,11 +28,11 @@
    
     var n = Number(prompt("Entrer le nombre des éléments de votre liste", ""));
     for(var i=0;i<n;i++){
-            nbrs[i]=Number(prompt("Entrer un nombre ",""));
+            nbrs[i]=Number(prompt("Entrer les éléments de tableau ",""));
     }
 
     document.write("Votre liste après le tri : ")
-    trier();
+    liste=trier();
     for(var i=0;i<n;i++){
             document.write("<br>"+nbrs[i]);
     }
